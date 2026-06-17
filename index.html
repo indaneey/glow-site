@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Smash - Fast Neon Arcade Game</title>
+    <style>
+        :root {
+            --bg-color: #0A0E1A;
+            --text-color: #F8FAFC;
+            --accent-cyan: #22D3EE;
+            --accent-pink: #EC4899;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: transparent;
+            -webkit-text-stroke: 2px var(--accent-cyan);
+            text-shadow: 0 0 15px rgba(34, 211, 238, 0.5);
+        }
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            color: #94A3B8;
+        }
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+        }
+        .badges img {
+            height: 60px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .badges img:hover {
+            transform: scale(1.05);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+            text-align: left;
+        }
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .feature-card h3 {
+            color: var(--accent-pink);
+            margin-top: 0;
+        }
+        footer {
+            margin-top: 80px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #64748B;
+        }
+        a {
+            color: var(--accent-cyan);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Glow Smash</h1>
+        <p class="subtitle">Tap the glow, avoid the trap!</p>
+        
+        <div class="badges">
+            <a href="#"><img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-example-preferred_2x.png" alt="Download on the App Store"></a>
+            <a href="#"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play"></a>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <h3>⚡ Lightning-Fast Gameplay</h3>
+                <p>The higher your level, the faster the glowing spheres spawn! Test your reflexes in this intense neon arcade challenge.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🚫 Avoid the Trap Color</h3>
+                <p>Every round has a forbidden color. Rewire your brain on the fly and avoid tapping it amidst the neon chaos.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🏆 Climb the Ranks</h3>
+                <p>Beat the clock, hunt down time spheres, and rack up huge combo scores to reach the highest levels.</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Indaneey Team. All rights reserved.</p>
+            <p><a href="privacy.html">Privacy Policy</a> | <a href="mailto:support@indaneey.com">Contact Support</a></p>
+        </footer>
+    </div>
+</body>
+</html>
